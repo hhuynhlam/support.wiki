@@ -1,2 +1,2 @@
-## Report An Issue
+## Report an issue
 https://github.com/hhuynhlam/support/issues/new
