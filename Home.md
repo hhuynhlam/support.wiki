@@ -1,1 +1,1 @@
-Please use the side navigation to find your app's support doc.
+Please select your app's support page in the side navigation.
